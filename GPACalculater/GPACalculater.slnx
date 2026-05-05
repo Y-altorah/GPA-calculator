@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="GPACalculater/GPACalculater.vcxproj" Id="b0a5e55d-17c5-47fe-9b8f-564e545ffe5c" />
+</Solution>
